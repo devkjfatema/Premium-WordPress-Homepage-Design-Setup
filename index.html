@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MY WORLD GURU — Bespoke Travel Design from Santorini, Greece</title>
+<meta name="description" content="A premium travel design & trip planning atelier based in Santorini. Private villas, yacht charters, cultural journeys and quiet luxury, composed by hand." />
+<meta property="og:title" content="MY WORLD GURU — Bespoke Travel Design from Santorini" />
+<meta property="og:description" content="Private villas, yacht charters, cultural journeys and quiet luxury across the Greek isles, composed by hand." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          serif: ['"Cormorant Garamond"','Times New Roman','serif'],
+          sans:  ['Inter','system-ui','sans-serif'],
+        },
+        colors: {
+          background: 'var(--background)',
+          foreground: 'var(--foreground)',
+          primary: { DEFAULT: 'var(--primary)', foreground: 'var(--primary-foreground)' },
+          muted: { DEFAULT: 'var(--muted)', foreground: 'var(--muted-foreground)' },
+          border: 'var(--border)',
+          ink: 'var(--ink)',
+          sand: 'var(--sand)',
+          aegean: 'var(--aegean)',
+        },
+        borderRadius: { DEFAULT: '0.25rem' },
+      }
+    }
+  }
+</script>
+<style>
+  :root{
+    --background: oklch(0.985 0.005 80);
+    --foreground: oklch(0.22 0.02 60);
+    --ink: oklch(0.18 0.015 60);
+    --sand: oklch(0.94 0.012 75);
+    --aegean: oklch(0.32 0.06 240);
+    --primary: oklch(0.66 0.18 38);
+    --primary-foreground: oklch(0.99 0 0);
+    --muted: oklch(0.96 0.008 75);
+    --muted-foreground: oklch(0.5 0.015 60);
+    --border: oklch(0.9 0.01 70);
+  }
+  html{ scroll-behavior:smooth; }
+  body{
+    background: var(--background); color: var(--foreground);
+    font-family: Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,h2,h3,h4{ font-family:"Cormorant Garamond",serif; font-weight:400; letter-spacing:-0.01em; }
+  .container-editorial{ width:100%; margin-inline:auto; padding-inline:1.5rem; max-width:76rem; }
+  .eyebrow{ font-family:Inter,sans-serif; font-size:.72rem; letter-spacing:.28em; text-transform:uppercase; color:var(--primary); font-weight:500; }
+  .hairline{ height:1px; width:3rem; background:var(--primary); display:inline-block; }
+  .text-ink{ color:var(--ink); }
+  .bg-ink{ background:var(--ink); }
+  .bg-sand{ background:var(--sand); }
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- HEADER -->
+<header class="absolute top-0 left-0 right-0 z-30">
+  <div class="container-editorial flex items-center justify-between py-6">
+    <a href="#" class="flex items-center gap-3">
+      <img src="assets/myworldguru-logo.png" alt="MY WORLD GURU" width="44" height="44" class="h-11 w-11 object-contain" />
+      <span class="hidden sm:block font-serif text-lg tracking-wide text-white drop-shadow">MY WORLD GURU</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-10 text-sm text-white/90">
+      <a href="#journeys" class="hover:text-white transition-colors">Journeys</a>
+      <a href="#process" class="hover:text-white transition-colors">Process</a>
+      <a href="#intake" class="hover:text-white transition-colors">Plan a Trip</a>
+    </nav>
+    <a href="#intake" class="hidden md:inline-flex items-center text-xs tracking-[0.2em] uppercase text-white border-b border-white/40 hover:border-white pb-1 transition-colors">Begin</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative h-[100svh] min-h-[640px] w-full overflow-hidden">
+  <img src="assets/hero-santorini.jpg" alt="Sunset over the whitewashed cliffs of Santorini" width="1920" height="1080" class="absolute inset-0 h-full w-full object-cover" />
+  <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/10 to-black/60"></div>
+  <div class="relative z-10 h-full container-editorial flex flex-col justify-end pb-20 md:pb-28">
+    <span class="eyebrow" style="color:rgba(255,255,255,.9)">Santorini · Greece</span>
+    <h1 class="mt-6 max-w-4xl text-white font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95]">
+      Journeys composed<br/>
+      <em class="italic font-light" style="color:var(--primary)">by hand.</em>
+    </h1>
+    <p class="mt-8 max-w-xl text-white/85 text-base md:text-lg leading-relaxed">
+      A private travel atelier on the caldera. We design singular trips across Greece and the Mediterranean — quiet, considered, entirely yours.
+    </p>
+    <div class="mt-10 flex flex-wrap items-center gap-6">
+      <a href="#intake" class="inline-flex items-center justify-center px-8 py-4 text-xs tracking-[0.25em] uppercase transition-colors" style="background:var(--primary);color:var(--primary-foreground)">Begin Your Journey</a>
+      <a href="#journeys" class="inline-flex items-center text-white text-xs tracking-[0.25em] uppercase border-b border-white/50 pb-1 hover:border-white">Explore the Atelier</a>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="py-28 md:py-40">
+  <div class="container-editorial grid md:grid-cols-12 gap-10 items-start">
+    <div class="md:col-span-4">
+      <span class="eyebrow">Our Atelier</span>
+      <span class="hairline mt-6 block"></span>
+    </div>
+    <div class="md:col-span-8">
+      <h2 class="text-3xl md:text-5xl leading-[1.1] text-ink">
+        We do not sell holidays.<br/>
+        <span class="italic" style="color:var(--muted-foreground)">We compose the days you will remember.</span>
+      </h2>
+      <p class="mt-8 max-w-2xl text-base md:text-lg leading-relaxed" style="color:var(--muted-foreground)">
+        MY WORLD GURU is a small atelier of trip designers based on the cliffs of Oia. We work with a limited number of travellers each season — building each itinerary slowly, from the people and places we know intimately. No catalogues. No commission-driven detours. Only a journey shaped to a single life.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEYS -->
+<section id="journeys" class="py-24 md:py-32 bg-sand">
+  <div class="container-editorial">
+    <div class="flex items-end justify-between flex-wrap gap-6 mb-16">
+      <div>
+        <span class="eyebrow">Signature Journeys</span>
+        <h2 class="mt-4 text-3xl md:text-5xl text-ink max-w-xl leading-[1.05]">Four directions, infinite versions.</h2>
+      </div>
+      <p class="max-w-sm" style="color:var(--muted-foreground)">Every itinerary is bespoke — these are the rooms through which most of our travellers enter.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/journey-villa.jpg" alt="Honeymoons & Anniversaries" loading="lazy" class="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" />
+          <span class="absolute top-4 left-4 text-white/90 text-xs tracking-[0.25em]">01</span>
+        </div>
+        <h3 class="mt-6 text-xl md:text-2xl text-ink">Honeymoons & Anniversaries</h3>
+        <p class="mt-2 text-sm leading-relaxed" style="color:var(--muted-foreground)">Caldera-edge suites, candlelit terraces and afternoons that belong to no one else.</p>
+      </article>
+
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/journey-yacht.jpg" alt="Private Yacht Charters" loading="lazy" class="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" />
+          <span class="absolute top-4 left-4 text-white/90 text-xs tracking-[0.25em]">02</span>
+        </div>
+        <h3 class="mt-6 text-xl md:text-2xl text-ink">Private Yacht Charters</h3>
+        <p class="mt-2 text-sm leading-relaxed" style="color:var(--muted-foreground)">Sail the Cyclades on your own clock — Mykonos, Folegandros, Milos, anywhere the wind invites.</p>
+      </article>
+
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/journey-culture.jpg" alt="Cultural Journeys" loading="lazy" class="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" />
+          <span class="absolute top-4 left-4 text-white/90 text-xs tracking-[0.25em]">03</span>
+        </div>
+        <h3 class="mt-6 text-xl md:text-2xl text-ink">Cultural Journeys</h3>
+        <p class="mt-2 text-sm leading-relaxed" style="color:var(--muted-foreground)">Private access to museums, archaeological sites and historians who turn marble into memory.</p>
+      </article>
+
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/journey-gastronomy.jpg" alt="Gastronomy & Wine" loading="lazy" class="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" />
+          <span class="absolute top-4 left-4 text-white/90 text-xs tracking-[0.25em]">04</span>
+        </div>
+        <h3 class="mt-6 text-xl md:text-2xl text-ink">Gastronomy & Wine</h3>
+        <p class="mt-2 text-sm leading-relaxed" style="color:var(--muted-foreground)">Vineyard tastings on volcanic soil, chef's-table dinners and markets known only to locals.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="py-28 md:py-36">
+  <div class="container-editorial">
+    <div class="max-w-2xl mb-20">
+      <span class="eyebrow">The Process</span>
+      <h2 class="mt-4 text-3xl md:text-5xl text-ink leading-[1.05]">How a trip with us<span class="italic" style="color:var(--muted-foreground)"> takes shape.</span></h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-y-14 gap-x-16">
+
+      <div class="border-t pt-8" style="border-color:var(--border)">
+        <div class="flex items-baseline gap-6">
+          <span class="font-serif text-3xl" style="color:var(--primary)">I.</span>
+          <h3 class="text-2xl text-ink">A quiet conversation</h3>
+        </div>
+        <p class="mt-4 leading-relaxed pl-12" style="color:var(--muted-foreground)">Tell us how you travel, who you travel with, and what would make this journey unforgettable.</p>
+      </div>
+
+      <div class="border-t pt-8" style="border-color:var(--border)">
+        <div class="flex items-baseline gap-6">
+          <span class="font-serif text-3xl" style="color:var(--primary)">II.</span>
+          <h3 class="text-2xl text-ink">A composed proposal</h3>
+        </div>
+        <p class="mt-4 leading-relaxed pl-12" style="color:var(--muted-foreground)">Within days, receive a personal itinerary — stays, sailings, tables and private guides, considered to the hour.</p>
+      </div>
+
+      <div class="border-t pt-8" style="border-color:var(--border)">
+        <div class="flex items-baseline gap-6">
+          <span class="font-serif text-3xl" style="color:var(--primary)">III.</span>
+          <h3 class="text-2xl text-ink">Refine, together</h3>
+        </div>
+        <p class="mt-4 leading-relaxed pl-12" style="color:var(--muted-foreground)">We adjust until every detail feels like yours. No templates, no upsell — only your trip.</p>
+      </div>
+
+      <div class="border-t pt-8" style="border-color:var(--border)">
+        <div class="flex items-baseline gap-6">
+          <span class="font-serif text-3xl" style="color:var(--primary)">IV.</span>
+          <h3 class="text-2xl text-ink">Travel, taken care of</h3>
+        </div>
+        <p class="mt-4 leading-relaxed pl-12" style="color:var(--muted-foreground)">On the ground, a single concierge is yours — 24 hours, every day of your journey.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTAKE -->
+<section id="intake" class="py-28 md:py-36 bg-ink text-background">
+  <div class="container-editorial grid md:grid-cols-12 gap-12 items-start">
+    <div class="md:col-span-5">
+      <span class="eyebrow">Begin the Conversation</span>
+      <h2 class="mt-6 font-serif text-4xl md:text-5xl leading-[1.05] text-white">
+        Five quiet questions.<br/>
+        <em class="italic" style="color:var(--primary)">A reply within 48 hours.</em>
+      </h2>
+      <p class="mt-6 leading-relaxed max-w-md" style="color:rgba(255,255,255,.7)">
+        No booking forms, no instant quotes. Just a short conversation so we can understand the journey you have in mind — and start composing it by hand.
+      </p>
+    </div>
+
+    <div class="md:col-span-7">
+      <div id="intakeCard" class="bg-background text-foreground p-8 md:p-12 shadow-2xl">
+        <!-- Question state -->
+        <div id="intakeQuestion">
+          <div class="flex items-center justify-between text-xs tracking-[0.25em] uppercase" style="color:var(--muted-foreground)">
+            <span id="qCounter">Question 01 / 05</span>
+            <span style="color:var(--primary)">MY WORLD GURU</span>
+          </div>
+          <div class="mt-2 h-px relative" style="background:var(--border)">
+            <div id="qProgress" class="absolute left-0 top-0 h-px transition-all duration-500" style="background:var(--primary); width:20%"></div>
+          </div>
+
+          <label id="qLabel" class="block mt-10 font-serif text-2xl md:text-3xl leading-snug text-ink"></label>
+
+          <div id="qInputWrap" class="mt-8"></div>
+
+          <div class="mt-10 flex items-center justify-between">
+            <button id="qBack" class="text-xs tracking-[0.25em] uppercase disabled:opacity-30" style="color:var(--muted-foreground)">← Back</button>
+            <button id="qNext" class="inline-flex items-center px-7 py-3 text-xs tracking-[0.25em] uppercase transition-colors disabled:opacity-40" style="background:var(--primary);color:var(--primary-foreground)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- Done state -->
+        <div id="intakeDone" class="py-10 text-center hidden">
+          <span class="eyebrow">Received</span>
+          <h3 class="mt-6 font-serif text-3xl md:text-4xl text-ink">Thank you.</h3>
+          <p class="mt-4 max-w-md mx-auto" style="color:var(--muted-foreground)">One of our designers will write to you personally within 48 hours — from Santorini, with the beginnings of a journey.</p>
+        </div>
+      </div>
+      <p class="mt-4 text-xs tracking-wide" style="color:rgba(255,255,255,.5)">
+        Form preview — to be implemented with Fluent Forms (Conversational) and synced to HubSpot CRM.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-28 md:py-36">
+  <div class="container-editorial grid md:grid-cols-2 gap-16">
+
+    <figure class="border-t pt-10" style="border-color:var(--border)">
+      <blockquote class="font-serif text-2xl md:text-3xl italic text-ink leading-snug">
+        “They listened more than they spoke — and somehow returned with the trip we hadn't known how to ask for.”
+      </blockquote>
+      <figcaption class="mt-8 text-sm tracking-wide" style="color:var(--muted-foreground)">
+        <span style="color:var(--foreground)">Élise & Antoine</span> · Paris — Cyclades, June
+      </figcaption>
+    </figure>
+
+    <figure class="border-t pt-10" style="border-color:var(--border)">
+      <blockquote class="font-serif text-2xl md:text-3xl italic text-ink leading-snug">
+        “Every door opened a little earlier than it should have. Every table was already waiting. Quiet magic.”
+      </blockquote>
+      <figcaption class="mt-8 text-sm tracking-wide" style="color:var(--muted-foreground)">
+        <span style="color:var(--foreground)">The Harrington Family</span> · London — Crete & Milos, August
+      </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink pt-20 pb-10" style="color:rgba(255,255,255,.8)">
+  <div class="container-editorial grid md:grid-cols-12 gap-10">
+    <div class="md:col-span-5">
+      <div class="flex items-center gap-3">
+        <img src="assets/myworldguru-logo.png" alt="MY WORLD GURU" width="48" height="48" class="h-12 w-12 object-contain p-1" style="background:rgba(255,255,255,.05)" />
+        <span class="font-serif text-xl tracking-wide text-white">MY WORLD GURU</span>
+      </div>
+      <p class="mt-6 max-w-sm text-sm leading-relaxed" style="color:rgba(255,255,255,.6)">
+        A private travel atelier on the caldera of Santorini, designing singular journeys across Greece and the Mediterranean.
+      </p>
+    </div>
+
+    <div class="md:col-span-3">
+      <h4 class="font-sans text-xs tracking-[0.25em] uppercase mb-5" style="color:var(--primary)">Atelier</h4>
+      <address class="not-italic text-sm leading-relaxed" style="color:rgba(255,255,255,.7)">
+        Oia, Santorini 84702<br/>
+        Cyclades, Greece<br/>
+        <a href="mailto:hello@myworldguru.com" class="hover:text-white transition-colors">hello@myworldguru.com</a>
+      </address>
+    </div>
+
+    <div class="md:col-span-4">
+      <h4 class="font-sans text-xs tracking-[0.25em] uppercase mb-5" style="color:var(--primary)">Licensing</h4>
+      <p class="text-xs leading-relaxed" style="color:rgba(255,255,255,.5)">
+        MY WORLD GURU (E-SERVICE)<br/>
+        VAT No. — <span class="italic">to be inserted</span><br/>
+        Greek National Tourism Organisation (GNTO) MH.T.E. License No. — <span class="italic">to be inserted</span><br/>
+        Registered office — <span class="italic">to be inserted</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="container-editorial mt-16 pt-6 border-t flex flex-wrap items-center justify-between gap-4 text-xs" style="border-color:rgba(255,255,255,.1);color:rgba(255,255,255,.4)">
+    <span>© <span id="year"></span> MY WORLD GURU. All rights reserved.</span>
+    <span>Crafted in Santorini · Greece</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Conversational intake
+  const questions = [
+    { label: "Where would you like the journey to begin?", placeholder: "Santorini, Mykonos, Athens, Crete…", type: "text" },
+    { label: "When are you thinking of travelling?", placeholder: "A month, a season, or exact dates", type: "text" },
+    { label: "Who is travelling with you?", options: ["Just the two of us","Family","A small group of friends","Solo"], type: "choice" },
+    { label: "What feels closest to your ideal trip?", options: ["Honeymoon","Yacht charter","Cultural deep-dive","Gastronomy & wine"], type: "choice" },
+    { label: "And your name + a good email to reply to?", placeholder: "Name · email", type: "text" },
+  ];
+  let step = 0, answer = "", answers = [];
+  const total = questions.length;
+  const qCounter = document.getElementById('qCounter');
+  const qProgress = document.getElementById('qProgress');
+  const qLabel = document.getElementById('qLabel');
+  const qInputWrap = document.getElementById('qInputWrap');
+  const qBack = document.getElementById('qBack');
+  const qNext = document.getElementById('qNext');
+  const intakeQuestion = document.getElementById('intakeQuestion');
+  const intakeDone = document.getElementById('intakeDone');
+
+  function pad(n){ return String(n).padStart(2,'0'); }
+
+  function render(){
+    const q = questions[step];
+    qCounter.textContent = `Question ${pad(step+1)} / ${pad(total)}`;
+    qProgress.style.width = `${((step+1)/total)*100}%`;
+    qLabel.textContent = q.label;
+    qBack.disabled = step === 0;
+    qInputWrap.innerHTML = '';
+    answer = "";
+
+    if(q.type === 'text'){
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.placeholder = q.placeholder;
+      input.className = 'w-full bg-transparent border-b outline-none py-3 text-lg transition-colors';
+      input.style.borderColor = 'var(--border)';
+      input.addEventListener('focus', () => input.style.borderColor = 'var(--primary)');
+      input.addEventListener('blur', () => input.style.borderColor = 'var(--border)');
+      input.addEventListener('input', e => { answer = e.target.value; qNext.disabled = !answer.trim(); });
+      qInputWrap.appendChild(input);
+      setTimeout(() => input.focus(), 50);
+      qNext.classList.remove('hidden');
+      qNext.disabled = true;
+      qNext.textContent = (step === total - 1 ? 'Send →' : 'Continue →');
+    } else {
+      const grid = document.createElement('div');
+      grid.className = 'grid sm:grid-cols-2 gap-3';
+      q.options.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = opt;
+        b.className = 'text-left px-5 py-4 border transition-colors';
+        b.style.borderColor = 'var(--border)';
+        b.addEventListener('mouseenter', () => { if(answer !== opt) b.style.borderColor = 'var(--foreground)'; });
+        b.addEventListener('mouseleave', () => { if(answer !== opt) b.style.borderColor = 'var(--border)'; });
+        b.addEventListener('click', () => {
+          answer = opt;
+          b.style.borderColor = 'var(--primary)';
+          b.style.background = 'color-mix(in oklab, var(--primary) 5%, transparent)';
+          setTimeout(next, 150);
+        });
+        grid.appendChild(b);
+      });
+      qInputWrap.appendChild(grid);
+      qNext.classList.add('hidden');
+    }
+  }
+
+  function next(){
+    answers[step] = answer;
+    if(step < total - 1){ step++; render(); }
+    else {
+      intakeQuestion.classList.add('hidden');
+      intakeDone.classList.remove('hidden');
+    }
+  }
+
+  qBack.addEventListener('click', () => { if(step > 0){ step--; render(); } });
+  qNext.addEventListener('click', next);
+
+  render();
+</script>
+
+</body>
+</html>
